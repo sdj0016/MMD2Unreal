@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · [English](README_EN.md) · [日本語](README_JA.md)
 
+## License and Usage
+
+**Original MMD2Unreal components that the project is entitled to license are provided under the [PolyForm Noncommercial License 1.0.0](LICENSE), not the MIT License. Commercial use is not authorized.** This includes using the plugin in commercial productions, client deliverables, paid services, or other for-profit projects. No commercial-use license is currently offered.
+
+The license permits qualifying personal learning, research, testing, and other noncommercial uses, modifications, and redistribution subject to its terms. **Third-party content is not relicensed by this repository:** Unreal Engine character assets and related materials in `Content/Manny`, external dependencies such as KawaiiPhysics / VRM4U, and user-supplied PMX / VMD assets remain subject to their respective rights holders' terms. See [LICENSE](LICENSE) for the controlling text.
+
 ## Project Overview
 ![LOGO](Docs/UserManual/DocPic/Icon128.png)
 

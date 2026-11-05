@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · [English](README_EN.md) · [日本語](README_JA.md)
 
+## 许可证与使用范围
+
+**MMD2Unreal 中由本项目权利人拥有且有权授权的部分，采用 [PolyForm Noncommercial License 1.0.0](LICENSE) 许可，而不是 MIT 许可。商业用途不被许可。** 包括将本插件用于商业制作、客户交付、付费服务或其他营利性项目；目前不提供商业使用授权。
+
+本许可证允许符合条款的个人学习、研究、测试，以及其他非商业用途下的使用、修改和再分发。**第三方内容不因本仓库的许可证而获得重新授权**：`Content/Manny` 中的 Unreal Engine 角色及相关资产、KawaiiPhysics / VRM4U 等外部插件，以及使用者导入的 PMX / VMD 资源，均须遵守其各自权利人的许可。完整条款以 [LICENSE](LICENSE) 为准。
+
 ## 项目简介
 ![LOGO](Docs/UserManual/DocPic/Icon128.png)
 
